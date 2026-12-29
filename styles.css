@@ -1,1 +1,82 @@
-/*  your css code here. If applicable */
+
+.navbar {
+    background-color: #e3f4fc;
+    padding: 10px 20px;
+}
+
+.navbar-brand {
+    margin-right: 20px;
+}
+
+.navbar-nav .nav-link {
+    color: #6c757d !important;
+    font-size: 18px;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #343a40 !important;
+}
+
+.dropdown-menu {
+    border-radius: 5px;
+}
+
+.form-control {
+    width: 235px !important;
+}
+
+.btn-outline-success {
+    color: #28a745;
+    border-color: #28a745;
+}
+
+/* Simple geometric brand logo */
+.brand-logo {
+    display: block;
+    position: relative;
+    width: 42px;
+    height: 42px;
+    transform: rotate(45deg);
+    background: #2879d0;
+    clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+
+.brand-logo span {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #08264a;
+    left: 13px;
+    top: 13px;
+}
+
+/* Mobile responsive styling */
+@media (max-width: 991px) {
+    .navbar {
+        padding: 20px 28px;
+    }
+
+    .navbar-brand {
+        margin-bottom: 15px;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 20px;
+        padding: 12px 0 !important;
+    }
+
+    .form-control {
+        width: 100% !important;
+        margin-bottom: 10px;
+    }
+
+    .form-inline {
+        display: block;
+    }
+
+    .form-inline .btn {
+        display: block;
+    }
+}
